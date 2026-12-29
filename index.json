@@ -1,6 +1,6 @@
 {
   "schema_version": "omnix-world-catalog-v1",
-  "updated_at": "2026-11-01T03:00:23+00:00",
+  "updated_at": "2026-12-29T17:46:30+00:00",
   "worlds": [
     {
       "id": "aurelia-echoes-beyond-the-gate",
@@ -20,6 +20,26 @@
         "url": "https://github.com/autonomx/omnix-worlds/releases/download/world-aurelia-echoes-beyond-the-gate-v2/aurelia-echoes-beyond-the-gate-cover.webp",
         "sha256": "cd9ec68b7801a0c686dd7cf5a652040de185cfd2489b29863852fa4a0c431573",
         "bytes": 10414
+      }
+    },
+    {
+      "id": "the-tithe-of-hollowmere",
+      "title": "The Tithe of Hollowmere",
+      "summary": "Three hundred years ago a god fell from the sky and died across the valley of Hollowmere. Its ribs now arch over the towns, its bones are mined for power, and something beneath the valley is still owed a tithe.",
+      "genre": "classic_fantasy",
+      "tone": "heroic adventure with mystery and slow dread",
+      "author": "autonomx",
+      "version": 1,
+      "published_at": "2026-12-29T17:46:30+00:00",
+      "bundle": {
+        "url": "https://github.com/autonomx/omnix-worlds/releases/download/world-the-tithe-of-hollowmere-v1/the-tithe-of-hollowmere.omnix-world.zip",
+        "sha256": "ee90248d1c1fd9868bb6d7f33b3328fa70f68725706b8ec8dadb21261305ad76",
+        "bytes": 172602973
+      },
+      "cover": {
+        "url": "https://github.com/autonomx/omnix-worlds/releases/download/world-the-tithe-of-hollowmere-v1/the-tithe-of-hollowmere-cover.png",
+        "sha256": "155d9a30249ff26710fac3e4565f31b8e116e5fb6adc3172fd9d0e5dce956853",
+        "bytes": 1068383
       }
     },
     {
